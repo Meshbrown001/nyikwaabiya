@@ -209,6 +209,13 @@ EMAIL_HOST_USER = config('EMAIL_HOST_USER', default='')
 EMAIL_HOST_PASSWORD = config('EMAIL_HOST_PASSWORD', default='')
 DEFAULT_FROM_EMAIL = config('DEFAULT_FROM_EMAIL', default='Nyikwa Abiya Welfare <no-reply@nyikwaabiya.local>')
 
+
+# Anymail sends email over HTTPS through Brevo, which Render's free tier allows.
+ANYMAIL = {
+    "BREVO_API_KEY": config("BREVO_API_KEY", default=""),
+}
+
+
 # After a correct reset code, the user has 10 minutes to choose a new password.
 PASSWORD_RESET_TIMEOUT = 600
 
