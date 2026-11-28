@@ -1,6 +1,6 @@
 /* ------------------------------------------------------------------
    landing.css - styling for index.html (the landing page)
-   Palette: deep blue, emerald, amber, off-white, white, slate, red.
+   Palette: deep blue, emerald, amber, icy white, white, slate, red.
    ------------------------------------------------------------------ */
 
 :root {
@@ -8,6 +8,7 @@
   --emerald: #059669;
   --amber: #F59E0B;
   --off-white: #F8FAFC;
+  --ice: #F3F8FC;
   --white: #FFFFFF;
   --slate: #1E293B;
   --red: #DC2626;
@@ -35,7 +36,7 @@ h1, h2, h3, h4, .brand-name, .btn, .tab { font-family: 'Plus Jakarta Sans', sans
 /* Header */
 header {
   position: sticky; top: 0; z-index: 20;
-  background: rgba(255,255,255,0.94);
+  background: rgba(243,248,252,0.94);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--line);
 }
@@ -67,20 +68,16 @@ header {
 
 /* Hero */
 .hero {
-  background:
-    radial-gradient(900px 440px at 85% -20%, rgba(5,150,105,0.10), transparent),
-    radial-gradient(760px 420px at 0% 120%, rgba(245,158,11,0.10), transparent),
-    var(--off-white);
-  color: var(--slate); padding: 96px 0 104px; text-align: center;
-  border-bottom: 1px solid var(--line);
+  background: var(--ice);
+  color: var(--slate); padding: 96px 0 12px; text-align: center;
 }
 .hero h1 { font-size: 48px; line-height: 1.1; font-weight: 800; letter-spacing: -1px; margin-bottom: 18px; color: var(--slate); }
 .hero h1 .accent { color: var(--amber); }
-.hero p { font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 600; font-size: 18px; letter-spacing: -0.2px; line-height: 1.55; color: var(--deep-blue); max-width: 580px; margin: 0 auto; }
+.hero p { font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 600; font-size: 18px; letter-spacing: -0.2px; line-height: 1.55; color: var(--slate); max-width: 580px; margin: 0 auto; }
 
-/* Green CTA */
-.cta-band { background: #065F46; color: var(--white); text-align: center; padding: 56px 24px; }
-.cta-band h2 { font-size: 28px; font-weight: 800; letter-spacing: -0.4px; margin-bottom: 22px; }
+/* Register section (icy white, same as hero) */
+.cta-band { background: var(--ice); color: var(--slate); text-align: center; padding: 0 24px 24px; }
+.cta-band h2 { display: none; } /* "Ready to join" heading removed */
 .btn { text-decoration: none; font-weight: 700; font-size: 15px; padding: 14px 30px; border-radius: 10px; cursor: pointer; border: none; transition: transform 0.15s ease, background 0.2s ease; display: inline-block; }
 .btn:hover { transform: translateY(-2px); }
 .cta-band .btn-amber { background: var(--amber); color: var(--deep-blue); }
@@ -110,11 +107,11 @@ footer { background: var(--slate); color: rgba(255,255,255,0.86); padding: 56px 
 }
 @media (max-width: 480px) {
   .nav-login { display: none; }
-  .hero { padding: 64px 0 72px; }
+  .hero { padding: 40px 0 12px; }
 }
 
 
 /* Hero call-to-action (Register moved into the hero) */
-.hero-actions { margin-top: 30px; }
+.hero-actions { margin-top: 16px; }
 .hero .btn-amber { background: var(--amber); color: var(--deep-blue); }
 .hero .btn-amber:hover { background: var(--amber-dark); }
