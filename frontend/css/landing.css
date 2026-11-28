@@ -112,3 +112,9 @@ footer { background: var(--slate); color: rgba(255,255,255,0.86); padding: 56px 
   .nav-login { display: none; }
   .hero { padding: 64px 0 72px; }
 }
+
+
+/* Hero call-to-action (Register moved into the hero) */
+.hero-actions { margin-top: 30px; }
+.hero .btn-amber { background: var(--amber); color: var(--deep-blue); }
+.hero .btn-amber:hover { background: var(--amber-dark); }
